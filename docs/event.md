@@ -3,7 +3,7 @@
 * **Nimi:** Catani lauamängu karikas 2026
 * **Koht:** TalTech Tudengimaja saal, Tallinn
 
-Osalejate piir: 24
+Osalejate piir: 28
 Registreerimine: avatud
 
 ## Saabumisjuhis
