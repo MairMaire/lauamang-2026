@@ -9,3 +9,5 @@ Infopakett tutvustab Catani lauamänguturniiri reegleid ja ajakava. Üritus on m
 * [Ürituse põhiinfo](docs/event.md)
 * [Programm](docs/program.md)
 * [Korraldaja kontrollnimekiri](docs/checklist.md)
+
+See infopakett on mõeldud nii turniiril osalejatele kui ka korraldustiimile.
