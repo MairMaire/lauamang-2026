@@ -5,3 +5,4 @@
 - [ ] Punktitabeli ja ajakava koostamine
 - [ ] Registreerimise avamine
 - [ ] Karika ja auhindade tellimine
+- [ ] Helitehnika ja mikrofonide testimine
