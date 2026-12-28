@@ -5,3 +5,6 @@
 
 Osalejate piir: 20
 Registreerimine: avatud
+
+## Saabumisjuhis
+Tudengimajja pääseb peaukse kaudu (Ehitajate tee 5); sissepääs on hoone paremast tiivast.
