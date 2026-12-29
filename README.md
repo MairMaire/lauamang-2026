@@ -5,7 +5,7 @@
 ## Eesmärk ja sihtrühm
 Infopakett tutvustab Catani lauamänguturniiri reegleid ja ajakava. Üritus on mõeldud kõigile lauamänguhuvilistele alates 16. eluaastast.
 
-* **Osalejate piir:** 20
+* **Osalejate piir:** 28
 
 ## Dokumendid
 * [Ürituse põhiinfo](docs/event.md) – toimumiskoht, saabumisjuhis, osalejate piir ja registreerimise staatus.
